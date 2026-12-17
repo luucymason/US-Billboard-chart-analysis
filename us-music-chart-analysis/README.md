@@ -1,8 +1,8 @@
-# \# US Billboard Hot 100 Music Chart Analysis (2000–2023)
+# \ US Billboard Hot 100 Music Chart Analysis (2000–2023)
 
 ## 
 
-## \## Overview of the project
+## \ Overview of the project
 
 The overarching research question studied: How do artists’ chart recurrence and performance vary over time in the music charts between 2000 and 2023?
 
@@ -18,7 +18,7 @@ This project investigates 3 specific areas of artist trajectory:
 
 ## 
 
-## \## Dataset
+## \ Dataset
 
 This project uses a dataset containing the US Billboard hot 100 chart data from 2000–2023 sourced from Kaggle, provided by the course. The code uses a copy of the original file named `music\_data\_cleaningcopy.csv`. The original source link to the raw data is provided here: **https://www.kaggle.com/datasets/suparnabiswas/billboard-hot-1002000-2023-data-with-features**
 
@@ -28,7 +28,7 @@ The original data, with 3,519 records and 69 columns contained invalid rows, dup
 
 
 
-## \## Methods used
+## \ Methods used
 
 * Exploratory analysis of artist frequency, annual chart activity, rankings and longevity was implemented.
 * Song entry classification using song URLs and artist credits.
@@ -39,7 +39,7 @@ The original data, with 3,519 records and 69 columns contained invalid rows, dup
 
 
 
-## \## Key findings
+## \ Key findings
 
 * Artist appearances are unevenly distributed, with Drake in first place with 70 appearances and runner-up Rihanna having 46 appearances.
 * Frequent appearances show only a very weak relationship with better average chart ranking (Spearman rho approximately −0.078).
@@ -54,7 +54,7 @@ The dataset cleaning, clustering, regression and recurrence calculations were ch
 
 
 
-## \## Instructions for how to run
+## \ Instructions for how to run
 
 1. Download the GitHub repository.
 2. Open uk\_music\_chart\_analysis.ipynb in Google Colab notebook.
@@ -65,13 +65,13 @@ The dataset cleaning, clustering, regression and recurrence calculations were ch
 
 
 
-## \## Limitations
+## \ Limitations
 
 The dataset covers only the US Top 100, not taking into account lower rankings, other countries or variables such as wider engagements and commercial factors. This dataset therefore is not a direct measure of overall listening popularity. The number of artist appearances in the data isn't necessarily the same as the number of individual songs due to how songs are credited. Consecutive-year recurrence excludes returns after longer gaps and only measures year-to-year reappearance. Cluster significance tests describe the features used to construct clusters, not independent validation, so therefore the tests are descriptive. Feature-selection pre-processing may allow some leakage across inner validation folds due to imputation occurring before the sequential feature selector, although outer test data remains separate and viable.
 
 
 
-## \## Technology used
+## \ Technology used
 
 Python, pandas, NumPy, Matplotlib, seaborn, SciPy, scikit-posthocs and scikit-learn.
 
