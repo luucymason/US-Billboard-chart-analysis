@@ -60,8 +60,7 @@ The dataset cleaning, clustering, regression and recurrence calculations were ch
 2. Open us_music_chart_analysis.ipynb in Google Colab notebook.
 3. Set the working directory to the repository's main folder, ensuring the data folder is accessible in the notebook.
 4. Install the required packages by running !pip install -r requirements.txt in a notebook cell.
-
-5\. Run all notebook cells in order to reproduce the cleaning, analysis and results.
+5. Run all notebook cells in order to reproduce the cleaning, analysis and results.
 
 
 
