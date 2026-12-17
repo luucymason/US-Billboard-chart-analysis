@@ -20,7 +20,7 @@ This project investigates 3 specific areas of artist trajectory:
 
 ## Dataset
 
-This project uses a dataset containing the US Billboard hot 100 chart data from 2000–2023 sourced from Kaggle, provided by the course. The code uses a copy of the original file named `music\_data\_cleaningcopy.csv`. The original source link to the raw data is provided here: **https://www.kaggle.com/datasets/suparnabiswas/billboard-hot-1002000-2023-data-with-features**
+This project uses a dataset containing the US Billboard hot 100 chart data from 2000–2023 sourced from Kaggle, provided by the course. The code uses a copy of the original file named `music_data_cleaningcopy.csv`. The original source link to the raw data is provided here: **https://www.kaggle.com/datasets/suparnabiswas/billboard-hot-1002000-2023-data-with-features**
 
 
 
@@ -57,7 +57,7 @@ The dataset cleaning, clustering, regression and recurrence calculations were ch
 ## Instructions for how to run
 
 1. Download the GitHub repository.
-2. Open uk\_music\_chart\_analysis.ipynb in Google Colab notebook.
+2. Open us_music_chart_analysis.ipynb in Google Colab notebook.
 3. Set the working directory to the repository's main folder, ensuring the data folder is accessible in the notebook.
 4. Install the required packages by running !pip install -r requirements.txt in a notebook cell.
 
